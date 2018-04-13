@@ -13,12 +13,10 @@ An Object attach its position and rotation when a ray cast selects the object. T
     1m. The although increasingly difficult to move and object onto a bullseye
     it isn't the largest offset and should only really be considered when you
     want absolute precision at long distances or the shaking of an object becomes noticeable.
-  - solution: motion damping
+  - Solution: motion damping
 
 # Vehicle Controls
-move an object as if it where a vehicle.
-## Advantages
-- Gamification of movement is critical for game design. Many Games use vehicles
+move an object as if it where a vehicle. Gamification of movement is critical for game design. Many non-VR games use vehicles
 ## Disadvantages
 - perspective: as the object moves in the scene the player is responsible for tracking it. Large objects are easy but diminish over a greater distance.
 - objects removed from line of sight. Its difficult to use a vehicle while sitting in a fixed position. It harder to navigate properly when you don't know the information of an object.
@@ -29,6 +27,10 @@ move an object as if it where a vehicle.
 
 # Force Powers
 use motion controllers position and velocity and acceleration to move an object.
+## Variations
+- Adding Force based on changes in velocity or acceleration. 
+- Modifying Velocity based on velocity or acceleration.
+- Snapping locations based on gestures.
 ## Advantages
 - Movement is predictable.
 - Precise movement of objects can be made so long as there is sufficient motion damping. 
