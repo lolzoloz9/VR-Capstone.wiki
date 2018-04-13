@@ -2,7 +2,7 @@
 
 # How to test
 
-# Possible Uses
+# Possible Usage
 
 # Advantages 
 
