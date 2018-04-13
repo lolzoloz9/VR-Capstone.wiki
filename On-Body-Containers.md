@@ -11,4 +11,4 @@ This system could be used to hold almost anything including pocket inventories, 
 The main advantage of this system is the ability to take an item with you and have it ready to grab at any time. A weapon like a sword or gun would be quick to grab and quick to use.  
 
 #Disadvantages
-The main disadvantage with our system is that it doesn't follow the player when they turn around or spin. In a room scale VR setup, this would definitely break the immersion, but it can work in a sitting or standing experience.  This problem is because it is tied to the tracking space of the player, rather than the body itself.  However, time constraints limited our ability to position it correctly, the concept is still functional though.  
+The main disadvantage with our system is that it doesn't follow the player when they turn around or spin. In a room scale VR setup, this would definitely break the immersion, but it can work in a sitting or standing experience.  This problem is because it is tied to the tracking space of the player, rather than the body itself.  However, time constraints limited our ability to position it correctly. The concept is still functional though.  
