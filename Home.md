@@ -7,6 +7,12 @@ All scripts are located in Assets/scripts, Scenes we have created are located in
 
 Authors
 Discontinuous Movement - Cameron White
+
 Wrist Inventory - Evan Funnell
+
 Wrist Menu - Evan Funnell
+
 Pocket Inventory - Evan Funnell
+
+Body Containers - Evan Funnell
+
