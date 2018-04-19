@@ -1,6 +1,9 @@
 # Description
 The idea behind the wrist menu was to create a menu system that feels easy to use but also believable in the world.  There are plenty of examples of VR games using floating windows or complicated menus.  Some of these function alright, but they tend to break your immersion and remind you that you are in a video game.  We wanted to design a menu system that feels intuitive to the player and doesn't break their immersion. Therefore, we came up with a design that surrounds the left wrist of the player.  Currently there are 4 panels, but these can be expanded and moved to fit the scenario. Each panel works as a button that can be pressed, performing some action.  Currently, that action is spawning different colored cubes.
 
+# Scripts Used
+Wrist_Menu.cs
+
 # How to test
 Press the 'X' button on the left Touch Controller to bring up the four menu panels.  By pointing with the right hand, you can tap each panel with the tip of your finger.  The panels are tied to your hand, so you can twist your wrist and they move with you.  This allows you to tap each panel separately, spawning different colored cubes for each panel.
 
