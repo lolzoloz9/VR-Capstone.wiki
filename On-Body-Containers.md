@@ -1,6 +1,9 @@
 # Description
 The idea with On-Body containers is to create place on the body you could attach certain objects for use later.  In this case, we wanted you to be able to attach the Pocket Container to you in order to carry it around, especially since we envisioned the container as a type of money pouch.  This has been seen in other VR titles such as Onward, which has certain areas on the body to hold grenades and pistols.
 
+# Scripts Used
+BodyContainer.cs
+
 # How to test
 In the Wrist_Inventory scene, there is a white cube floating on your left, if you hold the Pocket Inventory and toss it at the white cube, the pocket container will stick to it, allowing you to walk around.  At anytime you can grab the container with your left hand and pull it off the white cube in order to use it.  The small toss was necessary because Unity does not like detecting objects inside of other objects, and so it was better to make the object stick when it first starts to enter the collider instead.
 
