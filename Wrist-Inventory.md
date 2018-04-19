@@ -2,7 +2,8 @@
 Currently there are not a lot of inventory systems being implemented in a VR environment.  Games like Skyrim VR just take the existing menu system from the non-VR game and implement it as a floating menu in space that is clunky to navigate and not intuitive to the player.  We aimed to create a basic inventory system that feels natural to the player and fits in VR.  Our system allows the player to take objects in the world and physically place them into their inventory.  Items can be scrolled through by tapping buttons on either side of the display, but this could be changed to a swiping motion as well.  To acquire an item, you just need to reach into the inventory and pull the item back out.
 
 # Scripts Used
-Inventory_Swipe.ca
+Inventory_Swipe.cs
+ButtonBehaviours.cs
 
 # How to test
 To bring up the inventory, hold the 'X' button on the left Touch Controller.  This brings up your portable inventory.  With your right hand, grab an object (red or blue cube) and place it in the inventory.  The item will be added and a representation of the item will be displayed.  You can repeat this step to add more items, or reach into the center of the inventory with an open hand to bring the displayed item back into the world.  The item will remain relative to the player until they grab it.  Releasing 'Y' at any time will close the inventory.
