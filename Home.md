@@ -5,7 +5,7 @@ The main points investigated are inventory and item management and disconnected 
 
 All scripts are located in Assets/scripts, Scenes we have created are located in Assets/Scenes
 
-Authors
+# Authors
 Discontinuous Movement - Cameron White
 
 Wrist Inventory - Evan Funnell
